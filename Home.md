@@ -1,6 +1,6 @@
 Welcome to the what's in the fridge? wiki!
 
-## What's in the Fridge Proposal
+## What's in the Fridge? Proposal
 
 + [MVP List](https://github.com/shanenak/whats-in-the-fridge/wiki/MVP-List)
 + [Database Schema](https://github.com/shanenak/whats-in-the-fridge/wiki/Database-Schema)
