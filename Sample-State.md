@@ -4,9 +4,10 @@
       1: {
         id: 1,
         name: "Pad Thai",
-        cuisine: "Thai"
+        cuisineId: 1, 
+        authorId: 4, 
         servings: 2,
-        time_required: "25 minutes",
+        timeRequired: "25 minutes",
         ingredientList: [1, 2, 3],
         directions: [
           "Cook rice noodles according to package instructions. Drain and set aside.",`
@@ -17,13 +18,14 @@
           "Serve hot."
         ]
       },
-      2: {`
-        id: 2,`
-        name: "Yakisoba",`
-        cuisine: "Japanese"`
-        servings: 4,`
-        time_required: "25 minutes",`
-        ingredientList: [4, 5, 6],`
+      2: {
+        id: 2,
+        name: "Yakisoba",
+        cuisineId: 2,
+        authorId: 5, 
+        servings: 4,
+        timeRequired: "25 minutes",
+        ingredientList: [4, 5, 6],
         directions: [
           "Cook yakisoba noodles according to package instructions. Drain and set aside.",
           "In a wok or large skillet, heat vegetable oil over medium heat. Add sliced pork and stir-fry until cooked through.",
@@ -36,9 +38,10 @@
       3: {
         id: 3,
         name: "Chicken Noodle Soup",
-        cuisine: "American"
+        cuisineId: 3,
+        authorId: 7, 
         servings: 4,
-        time_required: "45 minutes",
+        timeRequired: "45 minutes",
         ingredientList: [7, 8, 9],
         directions: [
           "In a large pot, sauté chopped onion and minced garlic until translucent.",
@@ -54,39 +57,76 @@
     ingredients: {
       1: {
         id: 1,
-        recipeId: 1
+        recipeId: 1,
         name: "rice_noodles",
-        serving: 200g
-      },
-      2: {
-        id: 2,
-        recipeId: 1
-        name: "chicken_breast"
         serving: 200g
       },
       3: {
         id: 3,
-        recipeId: 1
-        name: "eggs"
+        recipeId: 1,
+        name: "eggs",
         serving: 2
       }
     },
-```
-    `likes: {`
-        `1: {`
-           `id: 1, `
-           `userId: 2,`
-           `chirpId: 1`
-        `}`
-    `}`
-  `},`
-  `ui: {`
-    `loading: true/false,`
-    `modal: true/false`
-  `},`
-  `errors: {`
-    `login: ["Incorrect username/password combination"],`
-    `chirpForm: ["Chirp body cannot be blank"],`
-  `},`
-  `session: { currentUserId: 25 }`
-`} `
+    cuisines: {
+      1: {
+        id: 1,
+        name: "Thai"
+      },
+      2: {
+        id: 2,
+        name: "Japanese"
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "gordon_ramsay",
+        icon: "fa-solid fa-pizza-slice"       
+      },
+      25: {
+        id: 25,
+        username: "bobby_flay",
+        icon: "fa-solid fa-fish-fins"
+      }
+    },
+    ratings: {
+      8: {
+        id: 8,
+        userId: 2,
+        recipeId: 3,
+        rating: 4,
+        comment: "Too many ingredients and steps",       
+      },
+      9: {
+        id: 9,
+        userId: 4,
+        recipeId: 6,
+        rating: 5,
+        comment: "Delicious!",        
+      },
+    },
+    savedRecipes: {
+      14: {
+        id: 8,
+        userId: 5,
+        recipeId: 2,
+        notes: "I'd use less garlic next time"    
+      },
+      15: {
+        id: 9,
+        userId: 5,
+        recipeId: 3,
+        notes: "Needed some spice!"       
+      },
+    },
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    rating: ["Please rate the recipe to submit your feedback"],
+  },
+  session: { currentUserId: 25 }
+}
