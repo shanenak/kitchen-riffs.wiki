@@ -34,26 +34,8 @@
           "Sprinkle sesame seeds over the noodles and toss once more.",
           "Serve hot, garnished with chopped green onions."
         ]
-      },
-      3: {
-        id: 3,
-        name: "Chicken Noodle Soup",
-        cuisineId: 3,
-        authorId: 7, 
-        servings: 4,
-        timeRequired: "45 minutes",
-        ingredientList: [7, 8, 9],
-        directions: [
-          "In a large pot, sauté chopped onion and minced garlic until translucent.",
-          "Add chicken broth, sliced carrots, sliced celery, thyme, bay leaf, salt, and pepper. Bring to a boil.",
-          "Add the noodles and cook according to the package instructions.",
-          "Stir in the shredded chicken and continue to cook until the noodles are done.",
-          "Discard the bay leaf and season with additional salt and pepper if needed.",
-          "Serve hot, garnished with parsley and green onions."
-        ]
-      },
+      }
      },
-    },
     ingredients: {
       1: {
         id: 1,
@@ -118,7 +100,7 @@
         userId: 5,
         recipeId: 3,
         notes: "Needed some spice!"       
-      },
+      }
     },
   ui: {
     loading: true/false,
