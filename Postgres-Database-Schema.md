@@ -5,6 +5,7 @@
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
+| icon            | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
@@ -21,6 +22,7 @@
 | id            | bigint    | not null, primary key          |
 | name          | string    | not null, indexed, unique      |
 | cuisine_id    | bigint    | not null, indexed, foreign key |
+| author_id     | bigint    | not null, indexed, foreign key |
 | time_required | bigint    | not null                       |
 | servings      | bigint    | not null                       |
 | created_at    | datetime  | not null                       |
@@ -28,6 +30,7 @@
 * has_many :ingredients
 * has_many :ratings
 * belongs_to :cuisine 
+* belongs_to :user
 
 ### ingredients
 | column name   | data type | details                        |
@@ -35,6 +38,7 @@
 | id            | bigint    | not null, primary key          |
 | name          | string    | not null, indexed, unique      |
 | recipe_id     | bigint    | not null, indexed, foreign key |
+| serving       | bigint    | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 * belongs_to :recipe
@@ -46,6 +50,7 @@
 | user_id     | string    | not null, indexed, foreign_key |
 | recipe_id   | bigint    | not null, indexed, foreign key |
 | rating      | int       | not null                       |
+| comment     | string    |                                |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * belongs_to :user 
