@@ -1,76 +1,77 @@
-`{`
-  `entities: {`
-    `recipes: {`
-      `1: {`
-        `id: 1,`
-        `name: "Pad Thai",`
-        `cuisine: "Thai"`
-        `servings: 2,`
-        `time_required: "25 minutes",`
-        `ingredientList: [1, 2, 3],`
-        `directions: [`
-                `"Cook rice noodles according to package instructions. Drain and set aside.",`
-                `"In a wok or large skillet, heat vegetable oil over medium heat. Add sliced chicken and cook until no longer pink.",`
-                `"Push the chicken to one side and pour beaten eggs into the empty space. Scramble the eggs and mix with the chicken.",`
-                `"Add sliced bell pepper, julienned carrot, and cooked rice noodles to the wok. Stir in soy sauce, fish sauce, tamarind paste, and brown sugar.",`
-                `"Toss everything together until well combined and heated through.",`
-                `"Serve hot."`
-              `]`
-      `},`
-      `2: {`
-        `id: 2,`
-        `name: "Yakisoba",`
-        `cuisine: "Japanese"`
-        `servings: 4,`
-        `time_required: "25 minutes",`
-        `ingredientList: [4, 5, 6],`
-        `directions: [`
-                `"Cook yakisoba noodles according to package instructions. Drain and set aside.",`
-                `"In a wok or large skillet, heat vegetable oil over medium heat. Add sliced pork and stir-fry until cooked through.",`
-                `"Add julienned carrot, shredded cabbage, and sliced onion. Stir-fry until vegetables are tender.",`
-                `"Add yakisoba noodles to the wok, then drizzle with oyster sauce, soy sauce, and Worcestershire sauce. Toss until well combined.",`
-                `"Sprinkle sesame seeds over the noodles and toss once more.",`
-                `"Serve hot, garnished with chopped green onions."`
-              `]`
-      `},`
-      `3: {`
-        `id: 3,`
-        `name: "Chicken Noodle Soup",`
-        `cuisine: "American"`
-        `servings: 4,`
-        `time_required: "45 minutes",`
-        `ingredientList: [7, 8, 9],`
-        `directions: [`
-                ``"In a large pot, sauté chopped onion and minced garlic until translucent.",``
-                ``"Add chicken broth, sliced carrots, sliced celery, thyme, bay leaf, salt, and pepper. Bring to a boil.",``
-                ``"Add the noodles and cook according to the package instructions.",``
-                ``"Stir in the shredded chicken and continue to cook until the noodles are done.",``
-                ``"Discard the bay leaf and season with additional salt and pepper if needed.",``
-                ``"Serve hot, garnished with parsley and green onions."``
-              `]`
-      `},`
-      `},`
-    `},`
-    `ingredients: {`
-      `1: {`
-        `id: 1,`
-        `recipeId: 1`
-        `name: "rice_noodles",`
-        `serving: 200g`
-      `},`
-      `2: {`
-        `id: 2,`
-        `recipeId: 1`
-        `name: "chicken_breast"`
-        `serving: 200g`
-      `}`
-      `3: {`
-        `id: 3,`
-        `recipeId: 1`
-        `name: "eggs"`
-        `serving: 2`
-      `}`
-    `},`
+```{
+  entities: {
+    recipes: {
+      1: {
+        id: 1,
+        name: "Pad Thai",
+        cuisine: "Thai"
+        servings: 2,
+        time_required: "25 minutes",
+        ingredientList: [1, 2, 3],
+        directions: [
+          "Cook rice noodles according to package instructions. Drain and set aside.",`
+          "In a wok or large skillet, heat vegetable oil over medium heat. Add sliced chicken and cook until no longer pink.",
+          "Push the chicken to one side and pour beaten eggs into the empty space. Scramble the eggs and mix with the chicken.",
+          "Add sliced bell pepper, julienned carrot, and cooked rice noodles to the wok. Stir in soy sauce, fish sauce, tamarind paste, and brown sugar.",
+          "Toss everything together until well combined and heated through.",
+          "Serve hot."
+        ]
+      },
+      2: {`
+        id: 2,`
+        name: "Yakisoba",`
+        cuisine: "Japanese"`
+        servings: 4,`
+        time_required: "25 minutes",`
+        ingredientList: [4, 5, 6],`
+        directions: [
+          "Cook yakisoba noodles according to package instructions. Drain and set aside.",
+          "In a wok or large skillet, heat vegetable oil over medium heat. Add sliced pork and stir-fry until cooked through.",
+          "Add julienned carrot, shredded cabbage, and sliced onion. Stir-fry until vegetables are tender.",
+          "Add yakisoba noodles to the wok, then drizzle with oyster sauce, soy sauce, and Worcestershire sauce. Toss until well combined.",
+          "Sprinkle sesame seeds over the noodles and toss once more.",
+          "Serve hot, garnished with chopped green onions."
+        ]
+      },
+      3: {
+        id: 3,
+        name: "Chicken Noodle Soup",
+        cuisine: "American"
+        servings: 4,
+        time_required: "45 minutes",
+        ingredientList: [7, 8, 9],
+        directions: [
+          "In a large pot, sauté chopped onion and minced garlic until translucent.",
+          "Add chicken broth, sliced carrots, sliced celery, thyme, bay leaf, salt, and pepper. Bring to a boil.",
+          "Add the noodles and cook according to the package instructions.",
+          "Stir in the shredded chicken and continue to cook until the noodles are done.",
+          "Discard the bay leaf and season with additional salt and pepper if needed.",
+          "Serve hot, garnished with parsley and green onions."
+        ]
+      },
+     },
+    },
+    ingredients: {
+      1: {
+        id: 1,
+        recipeId: 1
+        name: "rice_noodles",
+        serving: 200g
+      },
+      2: {
+        id: 2,
+        recipeId: 1
+        name: "chicken_breast"
+        serving: 200g
+      },
+      3: {
+        id: 3,
+        recipeId: 1
+        name: "eggs"
+        serving: 2
+      }
+    },
+```
     `likes: {`
         `1: {`
            `id: 1, `
