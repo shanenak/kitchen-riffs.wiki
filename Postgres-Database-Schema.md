@@ -17,16 +17,17 @@
 * has_many :notes 
 
 ### recipes
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | bigint    | not null, primary key          |
-| name          | string    | not null, indexed, unique      |
-| cuisine_id    | bigint    | not null, indexed, foreign key |
-| author_id     | bigint    | not null, indexed, foreign key |
-| time_required | bigint    | not null                       |
-| servings      | bigint    | not null                       |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | bigint    | not null, primary key          |
+| name           | string    | not null, indexed, unique      |
+| cuisine_id     | bigint    | not null, indexed, foreign key |
+| author_id      | bigint    | not null, indexed, foreign key |
+| ingredient_list| array     | not null                       |
+| time_required  | bigint    | not null                       |
+| servings       | bigint    | not null                       |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
 * has_many :ingredients
 * has_many :ratings
 * belongs_to :cuisine 
