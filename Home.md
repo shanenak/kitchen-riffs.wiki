@@ -1,6 +1,8 @@
-Welcome to the what's in the fridge? wiki!
+Welcome to the kitchen riffs wiki! This recipe website combines features from [Bon Appetit](https://www.bonappetit.com/) and [Epicurious](https://www.epicurious.com/). Users can search for recipes by name or by ingredient and can save links to recipes for future use.
 
-## What's in the Fridge? Proposal
+
+## Design Documents
+[Kitchen Riffs Live](https://github.com/shanenak/kitchen-riffs)
 
 + [Feature List](https://github.com/shanenak/whats-in-the-fridge/wiki/Feature-List)
 + [Postgres Database Schema](https://github.com/shanenak/whats-in-the-fridge/wiki/Postgres-Database-Schema)
