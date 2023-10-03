@@ -11,14 +11,14 @@
   * `ProfileComponent`
   * `RecipeIndex`
     * `RecipeIndexItem`
-* `/ratings/new`
+* `/recipes/:recipeId`
+  * `RecipeIndexItem`
   * `RatingForm`
+  * `SavedRecipeForm`
 * `/ratings/:ratingId`
   * `RatingId`
 * `/ratings/:ratingId/edit`
   * `RatingForm`
-* `/savedrecipes/new`
-  * `SavedRecipeForm`
 * `/savedrecipes/:SavedRecipeId`
   * `SavedRecipeId`
 * `/savedrecipes/:SavedRecipeId/edit`
