@@ -1,4 +1,4 @@
-### `users`
+## `users`
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | bigint    | not null, primary key     |
@@ -16,7 +16,7 @@
 * `has_many :ratings`
 * `has_many :notes`
 
-### `recipes`
+## `recipes`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | bigint    | not null, primary key          |
@@ -34,7 +34,7 @@
 * `belongs_to :cuisine` 
 * `belongs_to :user`
 
-### `ingredients`
+## `ingredients`
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | `id`            | bigint    | not null, primary key          |
@@ -45,7 +45,7 @@
 | `updated_at`    | datetime  | not null                       |
 * `belongs_to :recipe`
 
-### `ratings`
+## `ratings`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
@@ -58,7 +58,7 @@
 * `belongs_to :user` 
 * `belongs_to :recipe`
 
-### `saved_recipes`
+## `saved_recipes`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
