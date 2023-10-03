@@ -1,19 +1,25 @@
 * `/`
-> * `Splash`
+  * `Splash`
 * `/login`
-> * `SessionForm`
+  * `SessionForm`
 * `/signup`
-> * `SessionForm`
+  * `SessionForm`
 * `/feed`
-> * `ChirpIndex`
-> * `ChirpIndexItem`
+  * `RecipeIndex`
+    * `RecipeIndexItem`
 * `/users/:userId`
-> * `ProfileComponent`
-> * `ChirpIndex`
-> * `ChirpIndexItem`
-* `/chirps/new`
-> * `ChirpForm`
-* `/chirps/:chirpId`
-> * `ChirpShow`
-* `/chirps/:chirpId/edit`
-> * `ChirpForm`
+  * `ProfileComponent`
+  * `RecipeIndex`
+    * `RecipeIndexItem`
+* `/ratings/new`
+  * `RatingForm`
+* `/ratings/:ratingId`
+  * `RatingId`
+* `/ratings/:ratingId/edit`
+  * `RatingForm`
+* `/savedrecipes/new`
+  * `SavedRecipeForm`
+* `/savedrecipes/:SavedRecipeId`
+  * `SavedRecipeId`
+* `/savedrecipes/:SavedRecipeId/edit`
+  * `SavedRecipeForm`
