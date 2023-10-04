@@ -1,28 +1,32 @@
 ## HTML
 
-GET / - StaticPagesController#FrontendIndex
+`GET /` - `StaticPagesController#FrontendIndex`
 
 ## API Endpoints
 
 ### users
-* GET /api/users - returns the user information and the recipes that they have saved
-* POST /api/users - sign up
+* `GET /api/users` - returns the user information
+* `POST /api/users` - sign up new user
+
 ### session
-* GET /api/session - restore session
-* POST /api/session - log in
-* DELETE /api/session - log out
+* `GET /api/session` - restore session
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
 ### recipes
-* GET /api/recipes - returns relevant recipes (filtered by data/params)
-* GET /api/recipes/:id - returns recipe
+* `GET /api/recipes` - returns all recipes
+* `GET /api/recipes/:id` - returns recipe
+
 ### saved_recipes
-* GET /api/saved_recipes - returns relevant recipes (filtered by current user)
-* GET /api/saved_recipes/:id - returns saved recipe with notes
-* POST /api/saved_recipes - saves a recipe with notes
-* PATCH /api/saved_recipes/:id - edit notes in recipe
-* DELETE /api/saved_recipes/:id - remove a saved recipe
+* `GET /api/users/:id/saved_recipes` - returns recipes saved by current user
+* `GET /api/users/:id/saved_recipes/:id` - returns saved recipe with notes
+* `POST /api/users/:id/saved_recipes` - saves a recipe with notes
+* `PATCH /api/saved_recipes/:id` - edit notes in recipe
+* `DELETE /api/saved_recipes/:id` - remove a saved recipe
+
 ### ratings
-* GET /api/ratings - returns relevant ratings (filtered by current recipe)
-* GET /api/ratings/:id - returns saved rating and comment
-* POST /api/ratings - saves a rating and optionally comment
-* PATCH /api/ratings/:id - edits a rating and optionally comment
-* DELETE /api/ratings/:id - removes a rating and optionally comment
+* `GET /api/recipes/:id/ratings` - returns all ratings for specified recipe
+* `GET /api/ratings/:id` - returns saved rating and comment
+* `POST /api/recipes/:id/ratings` - saves a rating for the specified recipe and optionally comment
+* `PATCH /api/ratings/:id` - edits a rating and optionally comment
+* `DELETE /api/ratings/:id` - removes a rating and optionally comment
