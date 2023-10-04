@@ -1,4 +1,4 @@
-## Frontend Routes
+# Frontend Routes
 * `/` and `/search/<ingredient or name>`
   * `RecipeIndex`
     * `RecipeIndexItem`
