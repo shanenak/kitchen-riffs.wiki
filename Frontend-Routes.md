@@ -1,25 +1,22 @@
-* `/`
-  * `Splash`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
-* `/feed`
-  * `RecipeIndex`
-    * `RecipeIndexItem`
-* `/users/:userId`
-  * `ProfileComponent`
+## Frontend Routes
+* `/` and `/search/<ingredient or name>`
   * `RecipeIndex`
     * `RecipeIndexItem`
 * `/recipes/:recipeId`
   * `RecipeIndexItem`
-  * `RatingForm`
-  * `SavedRecipeForm`
-* `/ratings/:ratingId`
-  * `RatingId`
+  * `RatingForm` if logged in
+  * `SavedRecipeForm` if logged in
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `UserForm`
 * `/ratings/:ratingId/edit`
   * `RatingForm`
+* `/users/:userId`
+  * `SavedRecipeIndex`
+    * `SavedRecipeIndexItem`
 * `/savedrecipes/:SavedRecipeId`
-  * `SavedRecipeId`
+  * `SavedRecipeIndexItem`
+
 * `/savedrecipes/:SavedRecipeId/edit`
   * `SavedRecipeForm`
