@@ -3,7 +3,7 @@
   * `RecipeIndex`
     * `RecipeIndexItem`
 * `/recipes/:recipeId`
-  * `RecipeIndexItem`
+  * `RecipeShow`
   * `RatingForm` if logged in
   * `SavedRecipeForm` if logged in
 * `/login`
@@ -15,8 +15,7 @@
 * `/users/:userId`
   * `SavedRecipeIndex`
     * `SavedRecipeIndexItem`
-* `/savedrecipes/:SavedRecipeId`
-  * `SavedRecipeIndexItem`
-
-* `/savedrecipes/:SavedRecipeId/edit`
+* `/savedrecipes/:savedRecipeId`
+  * `SavedRecipeShow`
+* `/savedrecipes/:savedRecipeId/edit`
   * `SavedRecipeForm`
