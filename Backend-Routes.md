@@ -27,8 +27,6 @@
 * `DELETE /api/saved_recipes/:id` - remove a saved recipe
 
 ### ratings
-* `GET /api/recipes/:id/ratings` - returns all ratings for specified recipe
-* `GET /api/ratings/:id` - returns saved rating and comment
 * `POST /api/recipes/:id/ratings` - saves a rating for the specified recipe and optionally comment
 * `PATCH /api/ratings/:id` - edits a rating and optionally comment
 * `DELETE /api/ratings/:id` - removes a rating and optionally comment
