@@ -1,4 +1,4 @@
-Welcome to the kitchen riffs wiki! This recipe website combines features from [Bon Appetit](https://www.bonappetit.com/) and [Epicurious](https://www.epicurious.com/). Users can search for recipes by name or by ingredient and can save links to recipes for future use.
+Welcome to the kitchen riffs wiki! This recipe website is a clone of [Bon Appetit's website](https://www.bonappetit.com/) with the inclusion of features from [Epicurious](https://www.epicurious.com/). Users can search for recipes by name or by ingredient and can save links to recipes for future use.
 
 
 ## Design Documents
