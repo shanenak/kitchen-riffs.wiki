@@ -20,7 +20,7 @@
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | bigint    | not null, primary key          |
-| `name`           | string    | not null, indexed, unique      |
+| `name`           | string    | not null                       |
 | `user_id`        | bigint    | not null, indexed, foreign key |
 | `meal`           | string    |                                |
 | `dish`           | string    |                                |
