@@ -22,18 +22,17 @@
 | `id`             | bigint    | not null, primary key          |
 | `name`           | string    | not null, indexed, unique      |
 | `user_id`        | bigint    | not null, indexed, foreign key |
-| `meal`           | string    | not null                       |
-| `dish`           | string    | not null                       |
-| `cuisine`        | string    | not null                       |
-| `time_required`  | bigint    | not null                       |
-| `servings`       | bigint    | not null                       |
+| `meal`           | string    |                                |
+| `dish`           | string    |                                |
+| `cuisine`        | string    |                                |
+| `time_required`  | string    | not null                       |
+| `servings`       | string    | not null                       |
 | `ingredients`    | array     | not null                       |
 | `directions`     | array     | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 * `has_many :ingredients`
 * `has_many :ratings`
-* `belongs_to :cuisine` 
 * `belongs_to :user`
 
 ## `ingredients`
@@ -42,8 +41,8 @@
 | `id`            | bigint    | not null, primary key          |
 | `name`          | string    | not null, indexed, unique      |
 | `recipe_id`     | bigint    | not null, indexed, foreign key |
-| `amount`        | bigint    | not null                       |
-| `metric`        | string    | not null                       |
+| `amount`        | string    |                                |
+| `metric`        | string    |                                |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 * `belongs_to :recipe`
