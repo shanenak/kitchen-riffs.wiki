@@ -2,7 +2,7 @@ Welcome to the kitchen riffs wiki! This recipe website is a clone of [Bon Appeti
 
 
 ## Design Documents
-[Kitchen Riffs Live](https://github.com/shanenak/kitchen-riffs)
+[Kitchen Riffs Live](https://kitchen-riffs.onrender.com/)
 
 + [Feature List](https://github.com/shanenak/whats-in-the-fridge/wiki/Feature-List)
 + [Postgres Database Schema](https://github.com/shanenak/whats-in-the-fridge/wiki/Postgres-Database-Schema)
